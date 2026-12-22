@@ -1,5 +1,10 @@
 # 纸上山河 · 一场地理的远行
 
+> **在线访问**：<https://runlin1113.github.io/zhishang-shanhe/>
+> **源码仓库**：<https://github.com/runlin1113/zhishang-shanhe>（`main` 分支根目录，GitHub Pages 直接发布）
+>
+> 改完本地文件后更新线上：`git add -A && git commit -m "说明" && git push`，约 1 分钟自动生效。
+
 一个**零构建、单文件**的滚动叙事网页：从一张高考地理模拟卷出发，线框地球升起五条航线，依次落到**海南 · 苏州 · 北京 · 济南 · 西藏**五地——每一地先看「考点卡（手绘示意图）」，再翻到「实景大片」；最后五张拍立得回望、三屏引言、金句落印。
 
 - 交付物：`index.html`（约 160 KB，CSS/JS 全部内联，无框架、无外链图片）
@@ -105,6 +110,7 @@ python -m http.server 8080
 | JS 语法 | `node --check` 通过 |
 | 脚本 `prefers-reduced-motion` | 首屏直接终态、导览按钮隐藏 |
 | 字体 CDN 被阻断 | 页面与交互正常，仅回退字体 |
+| 线上 GitHub Pages 无头渲染 | 控制台错误 0；5 张缩略图全部 200 并即时显示；三族字体加载成功；文档高 19530 px 与本地一致 |
 
 ---
 
